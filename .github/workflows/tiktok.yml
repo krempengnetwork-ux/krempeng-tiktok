@@ -1,0 +1,50 @@
+name: Upload ke TikTok
+on:
+  workflow_dispatch:
+    inputs:
+      perintah:
+        description: Yang mau dijalankan
+        type: choice
+        options: [link, masuk, cek, upload]
+        default: cek
+      jumlah:
+        description: Jumlah video kalau upload (paling banyak 15)
+        default: "1"
+  # Tiap hari jam 10.23 WIB, hanya kalau variabel TT_OTOMATIS diisi "ya".
+  schedule:
+    - cron: "23 3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+jobs:
+  tiktok:
+    if: github.event_name == 'workflow_dispatch' || vars.TT_OTOMATIS == 'ya'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Jalankan konektor
+        env:
+          TT_CLIENT_KEY: ${{ vars.TT_CLIENT_KEY }}
+          TT_REDIRECT_URI: ${{ vars.TT_REDIRECT_URI }}
+          TT_USERNAME: ${{ vars.TT_USERNAME }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_CODE: ${{ secrets.TT_CODE }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          PERINTAH: ${{ inputs.perintah || 'upload' }}
+          JUMLAH: ${{ inputs.jumlah || '15' }}
+        run: python3 tiktok.py "$PERINTAH" "$JUMLAH"
+      - name: Simpan catatan
+        if: always()
+        run: |
+          [ -f tiktok.json ] || exit 0
+          git config user.name "konektor-tiktok"
+          git config user.email "konektor-tiktok@users.noreply.github.com"
+          git add tiktok.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Catat video yang sudah dikirim ke TikTok"
+          git pull --rebase
+          git push
