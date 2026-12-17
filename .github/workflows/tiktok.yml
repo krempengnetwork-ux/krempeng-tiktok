@@ -29,7 +29,7 @@ jobs:
         env:
           TT_CLIENT_KEY: ${{ vars.TT_CLIENT_KEY }}
           TT_REDIRECT_URI: https://github.com/krempengnetwork-ux/krempeng-tiktok
-          TT_USERNAME: ${{ vars.TT_USERNAME }}
+          TT_USERNAME: krempengnetworksolutions
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_CODE: ${{ secrets.TT_CODE }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}

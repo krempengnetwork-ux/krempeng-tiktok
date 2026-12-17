@@ -18,7 +18,6 @@ Tab **Variables**:
 | Nama | Isi |
 |---|---|
 | `TT_CLIENT_KEY` | Client key dari sandbox |
-| `TT_USERNAME` | username TikTok channel |
 
 Tab **Secrets**:
 | Nama | Isi |
