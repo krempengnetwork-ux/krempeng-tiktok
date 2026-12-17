@@ -3,5 +3,75 @@
     "judul": "WiFi Penuh tapi Lemot? Cek 3 Hal Ini",
     "publish_id": "v_pub_file~v2-1.7720180228563372052",
     "status": "terkirim"
+  },
+  "02.mp4": {
+    "judul": "Router, Switch, Access Point: Apa Bedanya?",
+    "publish_id": "v_pub_file~v2-1.7720181133878691860",
+    "status": "terkirim"
+  },
+  "03.mp4": {
+    "judul": "WiFi 2.4 GHz atau 5 GHz? Jangan Salah Pilih",
+    "publish_id": "v_pub_file~v2-1.7720181321993177108",
+    "status": "terkirim"
+  },
+  "04.mp4": {
+    "judul": "WiFi Lemah di Kamar? Cek Posisi Router Lo",
+    "publish_id": "v_pub_file~v2-1.7720181472488867860",
+    "status": "terkirim"
+  },
+  "05.mp4": {
+    "judul": "IP Address Itu Apa? Bedanya IP Lokal dan Publik",
+    "publish_id": "v_pub_file~v2-1.7720181496318117908",
+    "status": "terkirim"
+  },
+  "07.mp4": {
+    "judul": "Connected, No Internet? Cek Urut dari Sini",
+    "publish_id": "v_pub_file~v2-1.7720181593469700117",
+    "status": "terkirim"
+  },
+  "08.mp4": {
+    "judul": "Paket 100 Mbps, Kok Download Cuma 12 MB/s?",
+    "publish_id": "v_pub_file~v2-1.7720181571390720021",
+    "status": "terkirim"
+  },
+  "09.mp4": {
+    "judul": "VLAN Itu Apa? Pisahin WiFi Tamu dan Kantor",
+    "publish_id": "v_pub_file~v2-1.7720181617394911284",
+    "status": "terkirim"
+  },
+  "06.mp4": {
+    "judul": "Internet Nyala tapi Web Nggak Kebuka? Cek DNS",
+    "publish_id": "v_pub_file~v2-1.7720181805743114260",
+    "status": "terkirim"
+  },
+  "10.mp4": {
+    "judul": "Game Lag Padahal Internet Kencang? Kenali Ping dan Jitter",
+    "publish_id": "v_pub_file~v2-1.7720181987574630421",
+    "status": "terkirim"
+  },
+  "76.mp4": {
+    "judul": "IP 169.254 di Laptop: Kenapa Muncul dan Cara Beresinnya",
+    "publish_id": "v_pub_file~v2-1.7720182116188735508",
+    "status": "terkirim"
+  },
+  "77.mp4": {
+    "judul": "Halaman Login WiFi Kafe Nggak Muncul? Coba Cara Ini",
+    "publish_id": "v_pub_file~v2-1.7720182076686829589",
+    "status": "terkirim"
+  },
+  "78.mp4": {
+    "judul": "Semua Web Dibilang Tidak Aman? Cek Jam di Laptop Lo",
+    "publish_id": "v_pub_file~v2-1.7720182349169690676",
+    "status": "terkirim"
+  },
+  "79.mp4": {
+    "judul": "Wake on LAN: Nyalain Komputer Tanpa Pencet Tombol",
+    "publish_id": "v_pub_file~v2-1.7720182076686960661",
+    "status": "terkirim"
+  },
+  "80.mp4": {
+    "judul": "Internet Putus Sebentar-sebentar? Buktikan Pakai Ping -t",
+    "publish_id": "v_pub_file~v2-1.7720182401603110933",
+    "status": "terkirim"
   }
 }
