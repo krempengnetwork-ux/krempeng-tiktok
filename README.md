@@ -18,7 +18,6 @@ Tab **Variables**:
 | Nama | Isi |
 |---|---|
 | `TT_CLIENT_KEY` | Client key dari sandbox |
-| `TT_REDIRECT_URI` | sama persis dengan Redirect URI di atas |
 | `TT_USERNAME` | username TikTok channel |
 
 Tab **Secrets**:
